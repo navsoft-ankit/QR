@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using QRCoder;
 using SixLabors.ImageSharp;
@@ -9,6 +10,7 @@ using System.IO;
 
 [ApiController]
 [Route("api/qr")]
+[Authorize]
 public class QrController : ControllerBase
 {
     //Using JPEG format for QR code generation
