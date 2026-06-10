@@ -1,0 +1,6 @@
+@Qrapi_HostAddress = http://localhost:5014
+
+GET {{Qrapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
