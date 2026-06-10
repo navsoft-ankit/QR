@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Qrapi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd9eff2ece20a53294c412a0aecd44c0bf829536")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0cc48e1c3a63095598bde2add9d3a557c1b49549")]
 [assembly: System.Reflection.AssemblyProductAttribute("Qrapi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Qrapi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
