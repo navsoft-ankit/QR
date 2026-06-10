@@ -11,8 +11,9 @@ using System.IO;
 [Route("api/qr")]
 public class QrController : ControllerBase
 {
-    [HttpGet]
-    public IActionResult Get(string data)
+    //Using JPEG format for QR code generation
+    [HttpGet("jpeg")]
+    public IActionResult Getjpeg(string data)
     {
         using var qrGenerator = new QRCodeGenerator();
 
@@ -37,32 +38,23 @@ public class QrController : ControllerBase
 
         return File(outputStream.ToArray(), "image/jpeg");
     }
+
+
+    //Using PNG format for QR code generation
+    [HttpGet("png")]
+    public IActionResult GetPng(string data)
+    {
+        using var qrGenerator = new QRCodeGenerator();
+
+        var qrCodeData = qrGenerator.CreateQrCode(
+            data,
+            QRCodeGenerator.ECCLevel.Q
+        );
+
+        var qrCode = new PngByteQRCode(qrCodeData);
+        byte[] qrCodeBytes = qrCode.GetGraphic(20);
+
+        return File(qrCodeBytes, "image/png");
+    }
 }
 
-
-
-//Using PNG
-
-// using Microsoft.AspNetCore.Mvc;
-// using QRCoder;
-
-// [ApiController]
-// [Route("api/qr")]
-// public class QrController : ControllerBase
-// {
-//     [HttpGet]
-//     public IActionResult Get(string data)
-//     {
-//         using var qrGenerator = new QRCodeGenerator();
-
-//         var qrCodeData = qrGenerator.CreateQrCode(
-//             data,
-//             QRCodeGenerator.ECCLevel.Q
-//         );
-
-//         var qrCode = new PngByteQRCode(qrCodeData);
-//         byte[] qrCodeBytes = qrCode.GetGraphic(20);
-
-//         return File(qrCodeBytes, "image/png");
-//     }
-// }

@@ -38,3 +38,4 @@
 /home/nav114/Qrapi/bin/Debug/net8.0/System.Private.Windows.GdiPlus.dll
 /home/nav114/Qrapi/bin/Debug/net8.0/runtimes/win/lib/net8.0/Microsoft.Win32.SystemEvents.dll
 /home/nav114/Qrapi/bin/Debug/net8.0/SixLabors.ImageSharp.dll
+/home/nav114/Qrapi/obj/Debug/net8.0/Qrapi.sourcelink.json
